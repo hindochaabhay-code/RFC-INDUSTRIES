@@ -1,12 +1,13 @@
-import Head from 'next/head';
+import SEO from '../components/SEO';
 import ContactForm from '../components/ContactForm';
 
 export default function Contact() {
   return (
     <div className="bg-industrial-light min-h-screen">
-      <Head>
-        <title>Contact Us | RFC Industries</title>
-      </Head>
+      <SEO 
+        title="Contact Us | Request a Quote - RFC Industries"
+        description="Get in touch with RFC Industries for chemical product inquiries, bulk orders, and business partnerships."
+      />
 
       <div className="bg-industrial-DEFAULT py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in">

@@ -1,12 +1,13 @@
-import Head from 'next/head';
+import SEO from '../components/SEO';
 import CTASection from '../components/CTASection';
 
 export default function Infrastructure() {
   return (
     <div className="bg-white min-h-screen">
-      <Head>
-        <title>Infrastructure | RFC Industries</title>
-      </Head>
+      <SEO 
+        title="Our Infrastructure & Manufacturing Hub | RFC Industries"
+        description="Discover our state-of-the-art chemical manufacturing infrastructure and automated facilities."
+      />
 
       <div className="bg-industrial-DEFAULT py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in">

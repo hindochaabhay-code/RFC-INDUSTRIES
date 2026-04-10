@@ -1,4 +1,4 @@
-import Head from 'next/head';
+import SEO from '../components/SEO';
 import { useState } from 'react';
 import ProductCard from '../components/ProductCard';
 import CTASection from '../components/CTASection';
@@ -14,10 +14,10 @@ export default function Products({ initialProducts }) {
 
   return (
     <div className="bg-industrial-light min-h-screen">
-      <Head>
-        <title>Our Products | RFC Industries</title>
-        <meta name="description" content="Browse our complete catalog of industrial chemicals." />
-      </Head>
+      <SEO 
+        title="Our Chemical Products | RFC Industries"
+        description="Explore our comprehensive catalog of high-grade industrial chemicals, customized for diverse manufacturing needs."
+      />
 
       <div className="bg-industrial-DEFAULT py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in">

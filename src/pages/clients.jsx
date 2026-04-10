@@ -1,12 +1,13 @@
-import Head from 'next/head';
+import SEO from '../components/SEO';
 import CTASection from '../components/CTASection';
 
 export default function Clients() {
   return (
     <div className="bg-white min-h-screen">
-      <Head>
-        <title>Our Clients | RFC Industries</title>
-      </Head>
+      <SEO 
+        title="Our Global Clients & Partners | RFC Industries"
+        description="Join our network of satisfied global clients who trust RFC Industries for reliable chemical supply."
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
         <h1 className="text-4xl md:text-5xl font-extrabold text-industrial-dark font-outfit mb-6">Trusted Worldwide</h1>

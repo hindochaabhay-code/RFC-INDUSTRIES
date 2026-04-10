@@ -1,12 +1,13 @@
-import Head from 'next/head';
+import SEO from '../components/SEO';
 import CTASection from '../components/CTASection';
 
 export default function Quality() {
   return (
     <div className="bg-industrial-light min-h-screen">
-      <Head>
-        <title>Quality Assurance | RFC Industries</title>
-      </Head>
+      <SEO 
+        title="Quality Assurance & Testing | RFC Industries"
+        description="We adhere to strict quality control standards. Learn about our testing laboratories and compliance processes."
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
         <span className="text-industrial-accent font-semibold tracking-wider uppercase mb-2 block">Our Commitment</span>

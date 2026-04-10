@@ -1,4 +1,4 @@
-import Head from 'next/head';
+import SEO from '../components/SEO';
 import Link from 'next/link';
 import CTASection from '../components/CTASection';
 import staticProducts from '../data/products.json';
@@ -15,9 +15,17 @@ import staticProducts from '../data/products.json';
 export default function Home({ topProducts }) {
   return (
     <div>
-      <Head>
-        <title>RFC Industries | Industrial Chemicals Manufacturer</title>
-      </Head>
+      <SEO 
+        title="RFC Industries | Leading Industrial Chemicals Manufacturer & Exporter"
+        description="Top-tier manufacturer, supplier, and exporter of industrial chemicals based in India. Get high-quality chemical products for various industrial applications."
+        structuredData={{
+          "@context": "https://schema.org",
+          "@type": "ChemicalBusiness",
+          "name": "RFC Industries",
+          "url": "https://rfc-industries-demo.vercel.app",
+          "description": "Top-tier manufacturer, supplier, and exporter of industrial chemicals based in India."
+        }}
+      />
 
       {/* Hero Section */}
       <div className="relative bg-industrial-dark overflow-hidden min-h-[600px] flex items-center">

@@ -1,13 +1,13 @@
-import Head from 'next/head';
+import SEO from '../components/SEO';
 import CTASection from '../components/CTASection';
 
 export default function About() {
   return (
     <div className="bg-white">
-      <Head>
-        <title>About Us | RFC Industries</title>
-        <meta name="description" content="Company profile and history of RFC Industries." />
-      </Head>
+      <SEO 
+        title="About Us | RFC Industries - Chemical Experts"
+        description="Learn about RFC Industries, our history, mission, and commitment to delivering the highest quality industrial chemicals globally."
+      />
 
       <div className="bg-industrial-DEFAULT py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in">
