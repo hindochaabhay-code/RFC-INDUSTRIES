@@ -1,0 +1,37 @@
+[
+  {
+    "id": "calcium-bromide-anhydrous",
+    "name": "Calcium Bromide Anhydrous",
+    "category": "Bromide Derivatives",
+    "description": "High purity Calcium Bromide Anhydrous used in industrial and oil field applications.",
+    "image": "/images/placeholder.jpg"
+  },
+  {
+    "id": "zinc-bromide",
+    "name": "Zinc Bromide",
+    "category": "Oil Field Industrial Chemicals",
+    "description": "Premium quality Zinc Bromide widely used in well completion fluids.",
+    "image": "/images/placeholder.jpg"
+  },
+  {
+    "id": "sodium-bromine",
+    "name": "Sodium Bromine",
+    "category": "Fluorides Compound",
+    "description": "Specialized Sodium Bromine compound for industrial manufacturing.",
+    "image": "/images/placeholder.jpg"
+  },
+  {
+    "id": "potassium-bromide",
+    "name": "Potassium Bromide",
+    "category": "Industrial Chemicals",
+    "description": "Versatile Potassium Bromide suitable for various chemical processes.",
+    "image": "/images/placeholder.jpg"
+  },
+  {
+    "id": "calcium-fluoride-pure",
+    "name": "Calcium Fluoride Pure",
+    "category": "Fluorides Compound",
+    "description": "High grade Calcium Fluoride for specialty applications.",
+    "image": "/images/placeholder.jpg"
+  }
+]
